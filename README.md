@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner.svg" width="100%" alt="Shahzeen Fatima, Electrical Engineering graduate. AI/ML, computer vision, information security.">
+  <img src="assets/banner.svg" width="100%" alt="Shahzeen Fatima, AI and ML ENGINEER. AI/ML, computer vision, information security.">
 </picture>
 
 <img src="assets/lanyard.svg" width="340" alt="Developer ID card of Shahzeen Fatima, @shahzeenf602-ui">
@@ -11,7 +11,7 @@
 
 ## About Me
 
-I'm an **Electrical Engineering graduate** working where software, intelligent systems and security meet.
+I'm an **AL Engineer** working where software, intelligent systems and security meet.
 
 - Exploring AI, machine learning and computer vision
 - Developing Python-based applications
