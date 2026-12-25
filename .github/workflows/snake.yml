@@ -11,16 +11,15 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
     steps:
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: shahzeenf602-ui
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=DC143C&color_dots=161616,303036,55555E,85858D,DC143C
+            dist/github-contribution-grid-snake.svg?color_snake=%23DC143C&color_dots=%23161616,%23333338,%2355555E,%23888890,%23DC143C
 
-      - name: Publish animation to output branch
+      - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
