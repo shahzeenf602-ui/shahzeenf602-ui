@@ -18,8 +18,7 @@ jobs:
         with:
           github_user_name: shahzeenf602-ui
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=crimson&color_dots=darkslategray,slategray,gray,silver,crimson
-
+            dist/github-contribution-grid-snake.svg?color_snake=%23dc143c&color_dots=%234b5563,%236b7280,%239ca3af,%23d1d5db,%23dc143c
       - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
