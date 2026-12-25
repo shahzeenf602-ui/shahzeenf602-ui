@@ -1,73 +1,110 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" alt="AI and cybersecurity themed teal banner" width="100%" />
+<img src="assets/profile-banner.png" alt="Black and charcoal AI and cybersecurity banner with crimson highlights" width="100%" />
 
-# Hi, I'm Shahzeen Fatima 👋
+<br/>
 
-### Aspiring AI/ML & Information Security Engineer
-**Python • Computer Vision • Secure Software**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=DC143C&center=true&vCenter=true&width=800&lines=AI%2FML+%26+Information+Security;Computer+Vision+%7C+Python+%7C+Secure+Systems;Building.+Testing.+Learning." alt="Animated introduction" />
 
-Building practical projects at the intersection of intelligent systems and digital security.
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-shahzeenf602--ui-0D1B1E?style=for-the-badge&logo=github&logoColor=2DD4BF)](https://github.com/shahzeenf602-ui)
-[![Email](https://img.shields.io/badge/Email-Contact-0D1B1E?style=for-the-badge&logo=gmail&logoColor=2DD4BF)](mailto:shahzeenf602@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-shahzeenf602--ui-171719?style=flat-square&logo=github&logoColor=DC143C)](https://github.com/shahzeenf602-ui)
+[![Email](https://img.shields.io/badge/Email-Contact-171719?style=flat-square&logo=gmail&logoColor=DC143C)](mailto:shahzeenf602@gmail.com)
+[![Fiverr](https://img.shields.io/badge/Fiverr-3D_CAD_Design-171719?style=flat-square&logo=fiverr&logoColor=DC143C)](https://www.fiverr.com/arhamsalar541)
 
 </div>
 
 ---
 
-## About Me
+## `01 / PROFILE`
 
-I'm an Electrical Engineering graduate exploring **Artificial Intelligence, Machine Learning, Computer Vision, and Information Security**. I enjoy learning by building, testing, and documenting practical software projects.
+I'm an Electrical Engineering graduate focused on growing in **Artificial Intelligence, Machine Learning, and Information Security**. I learn by developing practical applications, exploring computer vision, and strengthening my software and security fundamentals.
 
-- 🔐 Interested in information security, authentication, and secure system design.
-- 🤖 Exploring AI/ML concepts and computer-vision applications.
-- 🐍 Building projects with Python and its data/vision ecosystem.
-- 🧪 Interested in testing, evaluation, and making software more reliable.
+- **AI / ML:** Exploring machine learning concepts, data analysis, and applied AI.
+- **Computer Vision:** Building image and video analysis applications with Python.
+- **Information Security:** Interested in authentication, integrity, secure system design, and security evaluation.
+- **Engineering mindset:** I value clear documentation, testing, and honest evaluation of system limitations.
 
-## Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0D1B1E?style=for-the-badge&logo=python&logoColor=2DD4BF" />
-  <img src="https://img.shields.io/badge/OpenCV-0D1B1E?style=for-the-badge&logo=opencv&logoColor=2DD4BF" />
-  <img src="https://img.shields.io/badge/MediaPipe-0D1B1E?style=for-the-badge&logo=google&logoColor=2DD4BF" />
-  <img src="https://img.shields.io/badge/NumPy-0D1B1E?style=for-the-badge&logo=numpy&logoColor=2DD4BF" />
-  <img src="https://img.shields.io/badge/Pandas-0D1B1E?style=for-the-badge&logo=pandas&logoColor=2DD4BF" />
-  <img src="https://img.shields.io/badge/Streamlit-0D1B1E?style=for-the-badge&logo=streamlit&logoColor=2DD4BF" />
-  <img src="https://img.shields.io/badge/React-0D1B1E?style=for-the-badge&logo=react&logoColor=2DD4BF" />
-  <img src="https://img.shields.io/badge/TypeScript-0D1B1E?style=for-the-badge&logo=typescript&logoColor=2DD4BF" />
-  <img src="https://img.shields.io/badge/Node.js-0D1B1E?style=for-the-badge&logo=nodedotjs&logoColor=2DD4BF" />
-  <img src="https://img.shields.io/badge/Git-0D1B1E?style=for-the-badge&logo=git&logoColor=2DD4BF" />
-</p>
-
-## Featured Projects
-
-| Project | What it does | Main technologies |
-|---|---|---|
-| [LiveGuard — Liveness Detection](https://github.com/shahzeenf602-ui/LiveGuard_liveness_detection) | A face-liveness prototype combining interactive challenges and video-based checks, with risk assessment and audit logging. | Python, OpenCV, MediaPipe, pytest |
-| [Hospital Patient Monitoring](https://github.com/shahzeenf602-ui/Hospital-Patient-Monitoring-system) | A dashboard for viewing patient records, vital signs, and rule-based risk indicators. | Python, Streamlit, Pandas |
-| [EduConnect](https://github.com/shahzeenf602-ui/School-Management-website-EDUConnect-) | A multi-role school-management and communication platform. | React, TypeScript, Node.js |
-| [Campus Connect](https://github.com/shahzeenf602-ui/Campus-Connect) | A student community platform for posts, clubs, events, and discussions. | React, Vite, Tailwind CSS |
-
-> **Project note:** LiveGuard is an educational liveness-detection prototype. It uses MediaPipe's pretrained face-landmark model alongside rule-based checks; it is not a trained identity-recognition model and does not guarantee detection of every spoofing method.
-
-## GitHub Activity
+## `02 / TECHNOLOGY`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shahzeenf602-ui&show_icons=true&hide_border=true&bg_color=0D1B1E&title_color=2DD4BF&text_color=CDECE8&icon_color=2DD4BF" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahzeenf602-ui&layout=compact&hide_border=true&bg_color=0D1B1E&title_color=2DD4BF&text_color=CDECE8" alt="Most used programming languages" />
+<img src="https://skillicons.dev/icons?i=python,opencv,cpp,js,ts,react,nodejs,html,css,git,github,vscode&perline=6&theme=dark" alt="Technology icons" />
 
 </div>
 
-## Connect
+**Libraries & tools:** MediaPipe · NumPy · Pandas · Matplotlib · Streamlit · pytest · SQLite
 
-- **GitHub:** [@shahzeenf602-ui](https://github.com/shahzeenf602-ui)
-- **Email:** [shahzeenf602@gmail.com](mailto:shahzeenf602@gmail.com)
-- **3D CAD / enclosure design:** [Fiverr profile](https://www.fiverr.com/arhamsalar541)
+## `03 / SELECTED WORK`
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [LiveGuard — Liveness Detection](https://github.com/shahzeenf602-ui/LiveGuard_liveness_detection)
+
+A face-liveness prototype combining interactive challenge-response checks with video analysis, risk assessment, and tamper-evident audit logging.
+
+`Python` `OpenCV` `MediaPipe` `pytest`
+
+</td>
+<td width="50%" valign="top">
+
+### [Hospital Patient Monitoring](https://github.com/shahzeenf602-ui/Hospital-Patient-Monitoring-system)
+
+A dashboard for patient records, vital-sign monitoring, and rule-based risk indicators.
+
+`Python` `Streamlit` `Pandas` `NumPy`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [EduConnect](https://github.com/shahzeenf602-ui/School-Management-website-EDUConnect-)
+
+A multi-role school-management and communication platform for students, parents, teachers, and administrators.
+
+`React` `TypeScript` `Node.js`
+
+</td>
+<td width="50%" valign="top">
+
+### [Campus Connect](https://github.com/shahzeenf602-ui/Campus-Connect)
+
+A student community platform featuring posts, clubs, events, and discussions.
+
+`React` `Vite` `Tailwind CSS`
+
+</td>
+</tr>
+</table>
+
+<sub>**Technical note:** LiveGuard uses MediaPipe's pretrained face-landmark model together with rule-based checks. It is an educational liveness prototype, not a trained identity-recognition model, and it does not guarantee detection of every spoofing method.</sub>
+
+## `04 / GITHUB METRICS`
 
 <div align="center">
-  <sub>Always learning • Building • Testing • Improving</sub>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shahzeenf602-ui&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=DC143C&text_color=B8B8BE&icon_color=DC143C&ring_color=DC143C" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahzeenf602-ui&layout=compact&hide_border=true&bg_color=0D0D0F&title_color=DC143C&text_color=B8B8BE" alt="Most used languages" />
+
+</div>
+
+## `05 / CONTRIBUTION ANIMATION`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/shahzeenf602-ui/shahzeenf602-ui/output/github-contribution-grid-snake.svg" alt="Animated contribution graph" width="100%" />
+
+</div>
+
+## `06 / CONNECT`
+
+- GitHub: [@shahzeenf602-ui](https://github.com/shahzeenf602-ui)
+- Email: [shahzeenf602@gmail.com](mailto:shahzeenf602@gmail.com)
+- CAD / enclosure design: [Fiverr](https://www.fiverr.com/arhamsalar541)
+
+<div align="center">
+<sub>Curiosity drives the build. Discipline drives the improvement.</sub>
 </div>
