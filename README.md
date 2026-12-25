@@ -1,115 +1,165 @@
- <div align="center">
+# Hi, I'm Shahzeen Fatima 👋
 
-<img src="assets/profile-banner.png" width="100%" alt="Minimal ink navy, pearl white and electric coral engineering portfolio banner" />
+\<div align="center">
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=900&color=C9E4F2&center=true&vCenter=true&width=750&lines=Electrical+Engineering+Graduate;Exploring+AI+%26+Machine+Learning;Computer+Vision+%7C+Information+Security;Building+Ideas+Into+Real+Projects](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=25\&duration=3000\&pause=900\&color=C9E4F2\&center=true\&vCenter=true\&width=750\&lines=Electrical+Engineering+Graduate;Exploring+AI+%26+Machine+Learning;Computer+Vision+%7C+Information+Security;Building+Ideas+Into+Real+Projects)" alt="Typing animation" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=FF5A5F&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%26+Machine+Learning;Information+Security+%7C+Computer+Vision;Building.+Experimenting.+Improving." alt="Animated introduction" />
+\<br/>
 
-<br/>
+**Engineering • Artificial Intelligence • Information Security**
 
-[GitHub](https://github.com/shahzeenf602-ui) &nbsp;·&nbsp;
-[Email](mailto:shahzeenf602@gmail.com) &nbsp;·&nbsp;
-[CAD Portfolio](https://www.fiverr.com/arhamsalar541)
+*Curious mind. Continuous learner. Builder of practical solutions.*
 
-</div>
+\<br/>
+
+
+\
+
+
+\</div>
 
 ---
 
-## ABOUT
+## ✦ About Me
 
-I'm an Electrical Engineering graduate developing my skills in **Artificial Intelligence, Machine Learning, and Information Security**.
+I'm an Electrical Engineering graduate interested in building technology that solves real-world problems.
 
-I enjoy turning technical concepts into practical projects, exploring computer vision, and understanding how intelligent systems can be designed, tested, and secured.
+My current learning and development interests include:
 
-- Exploring AI, machine learning and applied computer vision.
-- Developing Python-based applications and prototypes.
-- Learning secure authentication, data integrity and system security.
-- Interested in engineering, problem-solving and continuous improvement.
+- Artificial Intelligence and Machine Learning
+- Computer Vision and image processing
+- Information Security and secure systems
+- Python development and automation
+- Engineering design and practical problem-solving
 
-## TECHNOLOGY
+I enjoy exploring new technologies, developing projects, and continuously improving my technical skills.
 
-**Languages & development**
+---
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,nodejs,html,css,git,github,vscode,sqlite&theme=light&perline=6" alt="Development technologies" />
+## ✦ My Technology Stack
 
-**Libraries & frameworks**
+\<div align="center">
 
-`OpenCV` · `MediaPipe` · `NumPy` · `Pandas` · `Matplotlib` · `Streamlit` · `pytest`
+### Programming & Development
 
-**Areas of interest**
+\<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,ts,html,css,react,nodejs,streamlit&theme=light](https://skillicons.dev/icons?i=python,cpp,java,js,ts,html,css,react,nodejs,streamlit\&theme=light)" />
 
-`Artificial Intelligence` · `Computer Vision` · `Information Security` · `Secure Systems`
+### AI, Data & Security
 
-## SELECTED PROJECTS
+\<img src="[https://skillicons.dev/icons?i=opencv,tensorflow,pytorch,numpy,pandas,git,github,vscode&theme=light](https://skillicons.dev/icons?i=opencv,tensorflow,pytorch,numpy,pandas,git,github,vscode\&theme=light)" />
 
-### 01 — LiveGuard | Face Liveness Detection
+### Engineering & Design
 
-[Explore repository →](https://github.com/shahzeenf602-ui/LiveGuard_liveness_detection)
+\<img src="[https://skillicons.dev/icons?i=autocad,blender&theme=light](https://skillicons.dev/icons?i=autocad,blender\&theme=light)" />
 
-A Python-based liveness detection prototype using interactive facial challenges, video analysis, risk assessment and tamper-evident audit logging.
+\</div>
 
-`Python` `OpenCV` `MediaPipe` `HMAC-SHA256` `pytest`
+---
 
-### 02 — Hospital Patient Monitoring System
+## ✦ Featured Projects
 
-[Explore repository →](https://github.com/shahzeenf602-ui/Hospital-Patient-Monitoring-system)
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-A Streamlit dashboard for patient records, vital-sign monitoring and rule-based risk indicators.
+### 🔐 LiveGuard – Liveness Detection
 
-`Python` `Streamlit` `Pandas` `NumPy`
+A computer-vision-based liveness detection prototype using facial landmarks and challenge-response verification.
 
-### 03 — EduConnect
+**Technologies:** Python, OpenCV, MediaPipe, NumPy, HMAC-SHA256, Pytest.
 
-[Explore repository →](https://github.com/shahzeenf602-ui/School-Management-website-EDUConnect-)
+[View Repository →](https://github.com/shahzeenf602-ui/liveguard_liveness_detection)
 
-A multi-role school management and communication platform connecting students, parents, teachers and administrators.
+\</td> \<td width="50%" valign="top">
 
-`React` `TypeScript` `Node.js`
+### 🏥 Hospital Patient Monitoring
 
-### 04 — Campus Connect
+A dashboard-based patient monitoring project for displaying vital signs and rule-based risk indicators.
 
-[Explore repository →](https://github.com/shahzeenf602-ui/Campus-Connect)
+**Technologies:** Python, Streamlit, Pandas, NumPy, Matplotlib.
 
-A student community platform focused on posts, clubs, events and discussions.
+[View Repository →](https://github.com/shahzeenf602-ui/Hospital-Patient-Monitoring-system)
 
-`React` `Vite` `Tailwind CSS`
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-<sub>LiveGuard is an educational prototype using MediaPipe's pretrained face-landmark model and rule-based checks. It is not a trained identity-recognition model and does not guarantee detection of every spoofing method.</sub>
+### 🎓 EduConnect
 
-## GITHUB ACTIVITY
+A school management and communication platform connecting students, parents, teachers, and administrators.
 
-<div align="center">
+**Technologies:** React, TypeScript, Node.js, Tailwind CSS.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shahzeenf602-ui&show_icons=true&hide_border=true&bg_color=101827&title_color=F4F1E8&text_color=F4F1E8&icon_color=FF5A5F&ring_color=FF5A5F" alt="GitHub statistics" />
+[View Repository →](https://github.com/shahzeenf602-ui/School-Management-website-EDUConnect-)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahzeenf602-ui&layout=compact&hide_border=true&bg_color=101827&title_color=F4F1E8&text_color=F4F1E8" alt="Most used languages" />
+\</td> \<td width="50%" valign="top">
 
-</div>
+### 💙 Campus Connect
 
-<div align="center">
+A student-focused platform designed to support communication, collaboration, and campus interaction.
 
-<img src="https://raw.githubusercontent.com/shahzeenf602-ui/shahzeenf602-ui/output/github-contribution-grid-snake.svg?v=3" width="100%" alt="Contribution animation" />
+**Technologies:** React, Vite, Tailwind CSS.
 
-</div>
+[View Repository →](https://github.com/shahzeenf602-ui/Campus-Connect)
 
-## CURRENT DIRECTION
+\</td>
+\</tr>
+\</table>
 
-- Deepening Python and computer vision fundamentals.
-- Exploring practical AI and machine learning applications.
-- Strengthening information security knowledge.
-- Building and documenting engineering projects.
+---
 
-## LET'S CONNECT
+## ✦ GitHub Analytics
 
-Interested in engineering, intelligent systems, and meaningful collaboration.
+\<div align="center">
 
-**GitHub:** [@shahzeenf602-ui](https://github.com/shahzeenf602-ui)  
-**Email:** [Contact me](mailto:shahzeenf602@gmail.com)  
-**3D CAD Design:** [Fiverr portfolio](https://www.fiverr.com/arhamsalar541)
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=shahzeenf602-ui&show_icons=true&hide_border=true&bg_color=252B33&title_color=FFD447&icon_color=C9E4F2&text_color=C9E4F2&rank_icon=github](https://github-readme-stats.vercel.app/api?username=shahzeenf602-ui\&show_icons=true\&hide_border=true\&bg_color=252B33\&title_color=FFD447\&icon_color=C9E4F2\&text_color=C9E4F2\&rank_icon=github)" />
 
-<div align="center">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shahzeenf602-ui&layout=compact&hide_border=true&bg_color=252B33&title_color=FFD447&text_color=C9E4F2](https://github-readme-stats.vercel.app/api/top-langs/?username=shahzeenf602-ui\&layout=compact\&hide_border=true\&bg_color=252B33\&title_color=FFD447\&text_color=C9E4F2)" />
 
-<sub>Designed with curiosity. Built with purpose. Improved through practice.</sub>
+\<br/>
 
-</div>
+\<img width="70%" src="[https://streak-stats.demolab.com?user=shahzeenf602-ui&hide_border=true&background=252B33&ring=FFD447&fire=FFD447&currStreakLabel=C9E4F2&sideLabels=C9E4F2&currStreakNum=FFD447&sideNums=C9E4F2&dates=C9E4F2](https://streak-stats.demolab.com?user=shahzeenf602-ui\&hide_border=true\&background=252B33\&ring=FFD447\&fire=FFD447\&currStreakLabel=C9E4F2\&sideLabels=C9E4F2\&currStreakNum=FFD447\&sideNums=C9E4F2\&dates=C9E4F2)" />
+
+\</div>
+
+---
+
+## ✦ Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=shahzeenf602-ui&bg_color=252B33&color=C9E4F2&line=FFD447&point=C9E4F2&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=shahzeenf602-ui\&bg_color=252B33\&color=C9E4F2\&line=FFD447\&point=C9E4F2\&area=true\&hide_border=true)" width="100%" />
+
+\<br/>
+
+\<img src="[https://raw.githubusercontent.com/shahzeenf602-ui/shahzeenf602-ui/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/shahzeenf602-ui/shahzeenf602-ui/output/github-contribution-grid-snake.svg)" width="100%" alt="GitHub contribution snake animation" />
+
+\</div>
+
+---
+
+## ✦ Currently Exploring
+
+- Computer vision and intelligent detection systems
+- Secure application development
+- Python and AI-based applications
+- Practical engineering solutions
+- Better software development practices
+
+---
+
+## ✦ Let's Connect
+
+\<div align="center">
+
+**Have an interesting project or collaboration idea? Let's connect!**
+
+
+\
+
+
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:252B33,50\:C9E4F2,100\:FFD447&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:252B33,50\:C9E4F2,100\:FFD447\&height=110\&section=footer)" width="100%" />
+
+**Thanks for visiting my profile! ✨**
+
+\</div>
