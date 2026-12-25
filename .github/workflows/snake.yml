@@ -1,3 +1,4 @@
+
 name: Generate contribution animation
 
 on:
@@ -17,7 +18,7 @@ jobs:
         with:
           github_user_name: shahzeenf602-ui
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23DC143C&color_dots=%23161616,%23333338,%2355555E,%23888890,%23DC143C
+            dist/github-contribution-grid-snake.svg?color_snake=crimson&color_dots=darkslategray,slategray,gray,silver,crimson
 
       - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v4
