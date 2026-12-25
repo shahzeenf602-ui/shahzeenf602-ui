@@ -28,8 +28,8 @@ jobs:
         with:
           github_user_name: shahzeenf602-ui
           outputs: |
-            assets/snake-dark.svg?color_snake=%23C9E4F2&color_dots=%23323a45,%236d6540,%239c8a43,%23cdaf45,%23FFD447
-            assets/snake.svg?color_snake=%23252B33&color_dots=%23e4f1f9,%23ffeeb5,%23FFD447,%238f8550,%23252B33
+            assets/snake-dark.svg?color_snake=%23C8B6E2&color_dots=%234E3D3B,%23715F6F,%239886A3,%23C8B6E2,%23F5F0E8
+            assets/snake.svg?color_snake=%23827085&color_dots=%23E5DCE6,%23C8B6E2,%239785A1,%23685664,%233B2928
 
       - name: Refresh data cards
         env:

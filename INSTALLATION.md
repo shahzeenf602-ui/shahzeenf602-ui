@@ -1,61 +1,43 @@
 # Installation
 
-This folder goes into your profile repository, `shahzeenf602-ui/shahzeenf602-ui`.
+This folder replaces the contents of `shahzeenf602-ui/shahzeenf602-ui`.
 
-## 1. Upload
+## Upload with Git (recommended)
 
-With Git (run from inside the unzipped `project` folder's parent):
+Unzip, then from the folder that contains `shahzeen-profile`:
 
 ```bash
 git clone https://github.com/shahzeenf602-ui/shahzeenf602-ui
-cp -r project/. shahzeenf602-ui/
+cp -r shahzeen-profile/. shahzeenf602-ui/
 cd shahzeenf602-ui
+git rm --ignore-unmatch assets/profile-banner.png   # old red/black banner, no longer used
 git add -A
-git commit -m "Redesign profile dashboard"
+git commit -m "Espresso and lavender redesign"
 git push
 ```
 
-`project/.` copies the hidden `.github` folder too. Your old `README.md` and
-`.github/workflows/snake.yml` are replaced (both stay in Git history). Other files are untouched.
+If the push is rejected because the daily bot committed first, run
+`git pull --rebase -X theirs` and then `git push`.
 
-In the browser instead: **Add file → Upload files**, then check that
-`.github/workflows/snake.yml` really arrived. Hidden folders are easy to miss;
-if it did not, edit that file on GitHub and paste in the new contents.
+## Upload in the browser
 
-## 2. Allow the workflow to commit
+1. **Add file → Upload files**, drag in the contents of `shahzeen-profile`, commit.
+2. Check that `.github/workflows/snake.yml` changed. Hidden folders are often skipped;
+   if so, open that file on GitHub and paste in the new contents. Without this,
+   the next run brings back the old snake colors.
+3. Delete `assets/profile-banner.png`.
 
-Repository **Settings → Actions → General → Workflow permissions → Read and write permissions → Save**.
+## After uploading
 
-## 3. Run it once
+The push starts **Update profile dashboard** automatically. If it does not, run it from the
+**Actions** tab. It refreshes the statistics, languages, milestones, activity and both snakes.
+Then hard-refresh your profile (Ctrl+Shift+R). Image caching can delay changes by a few minutes.
 
-**Actions → Update profile dashboard → Run workflow**. A push that changes the workflow
-also starts it. It then runs daily.
-
-It rewrites `stats.svg`, `langs.svg`, `trophies.svg`, `activity.svg` and both snake files
-with live data. No personal access token is needed.
-
-## 4. Check
-
-Open https://github.com/shahzeenf602-ui and hard-refresh (Ctrl+Shift+R).
-GitHub caches images, so a change can take a few minutes to show.
-
-## Before and after the first run
-
-| Card | Shipped in this ZIP (25 Dec 2026) | After the workflow runs |
-|---|---|---|
-| Statistics | Counts from the five project repos and your contribution grid | Contributions, commits, pull requests, repositories, followers, stars |
-| Languages | File sizes by extension in five project repos (an estimate, not GitHub's own method) | GitHub's language data for all public non-fork repos |
-| Activity and snake | Your existing snake data, recoloured | Current contribution calendar |
-
-## If something goes wrong
-
-- **Push rejected (403):** repeat step 2.
-- **Cards did not change:** open the failed run under Actions and read the red step. Old cards stay in place on failure.
-- **Schedule stopped:** GitHub disables schedules in repositories with no activity for 60 days; re-enable it under Actions.
-- The old `output` branch is no longer used. You can delete it.
+The old `output` branch is no longer used and can be deleted.
 
 ## Editing
 
-- Text and project cards: edit the SVG files directly; each is plain text.
-- Palette: `#252B33`, `#C9E4F2`, `#FFD447`. Data-card colours are at the top of `scripts/cards.py`.
-- "Liveness" milestone text is fixed in `scripts/update_cards.py`.
+- Name, role, About, tech stack, projects, buttons, footer: edit `scripts/build_assets.py`,
+  then run `python3 scripts/build_assets.py`.
+- Data card design: `scripts/cards.py` (redrawn by the workflow).
+- Palette: Espresso `#3B2928`, Lavender `#C8B6E2`, Soft Cream `#F5F0E8`.
