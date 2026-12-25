@@ -11,7 +11,7 @@
 
 ## About Me
 
-I'm an **AL Engineer** working where software, intelligent systems and security meet.
+I'm an **AI Engineer** working where software, intelligent systems and security meet.
 
 - Exploring AI, machine learning and computer vision
 - Developing Python-based applications
